@@ -1,0 +1,25 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data
+data/
+
+# Trained models
+models/*.pkl
+models/*.joblib
+
+# MLflow
+mlruns/
+.mlflow/
+
+# Environment variables
+.env
+
+# OS
+.DS_Store
+Thumbs.db
